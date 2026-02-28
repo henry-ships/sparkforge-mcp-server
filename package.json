@@ -1,0 +1,53 @@
+{
+  "name": "sparkforge-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for SparkForge — 25 pay-per-use utility APIs powered by x402 micropayments on Base",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sparkforge",
+    "x402",
+    "ai-tools",
+    "agents",
+    "micropayments",
+    "base",
+    "usdc"
+  ],
+  "homepage": "https://sparkforge.sh",
+  "bugs": "https://github.com/sparkforge-sh/sparkforge-mcp-server/issues",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sparkforge-sh/sparkforge-mcp-server.git"
+  },
+  "license": "MIT",
+  "author": "SparkForge",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "sparkforge-mcp-server": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.2",
+    "viem": "^2.28.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
